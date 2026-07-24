@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Mona Gajwani  
 
-🚀 **Aspiring Data Analyst | Business Strategist | AI & BI Enthusiast**  
-💡 Passionate about **data-driven decision making, business strategies, and continuous learning**  
+🤖 **AI Trainer | ML, LLMs & RAG | Turning Data into Intelligent Systems
+💡 Passionate about building AI-powered solutions, machine learning, and applying analytics to real-world business problems**  
 
 ---
 
@@ -13,12 +13,11 @@ I thrive on transforming raw data into actionable insights and meaningful storie
 
 ---
 
-## 🛠️ Skills & Tools  
-- **Languages & Databases**: SQL, Python, MySQL  
-- **Data Visualization**: Power BI, Excel  
-- **ETL & Data Handling**: Data Cleaning, Data Transformation  
-- **Business Tools**: CRM, Compliance Analytics  
-- **Focus Areas**: Business Intelligence, AI for Business Strategy, Data Storytelling  
+## Languages: Python, SQL, MySQL
+AI/ML: Scikit-learn, TensorFlow/PyTorch (list only what you actually know), Prompt Engineering, RAG, LLM fundamentals
+Data Handling: Pandas, NumPy, Data Cleaning, ETL, Data Transformation
+Visualization & BI: Power BI, Excel
+Other: CRM & Compliance Analytics (from prior fraud/compliance background), Git/GitHub
 
 ---
 
